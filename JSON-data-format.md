@@ -332,3 +332,10 @@ A snippet of the current JSON output:
    }
 }
 ```
+
+Some comments:
+
+* the `input_text` field is never used;
+* the `wdiff` format is the plain output from the wdiff command; a better name would be `similarity`, containing a number (percentage)
+* the `summary` section should not be contained in the JSON, but computed on the basis of some values contained in the JSON itself
+* the nesting of the dictionary must be flattened
