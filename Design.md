@@ -4,3 +4,20 @@
 
 Refactoring of the original script.
 Support for external tools (valgrind, wdiff) not included yet.
+
+
+**Progress**
+
+- [ ] App
+- [ ] PVCheckDriver
+- [ ] ResultFormatter
+  * [ ] TextFormatter
+  * [ ] ColoredTextFormatter
+  * [ ] JSONFormatter
+  * [ ] CombinedFormatter
+- [ ] executor
+- [X] match
+- [X] parser
+- [X] TestSuite
+- [X] TestCase
+- [X] Section
