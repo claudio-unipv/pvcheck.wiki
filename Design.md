@@ -1,22 +1,22 @@
-![Class diagram](http://yuml.me/cb9bf489)
+![Class diagram](http://yuml.me/7a9dd8c3)
 
-(Diagram created with [yUML](http://yuml.me/edit/cb9bf489))
+(Diagram created with [yUML](http://yuml.me/edit/7a9dd8c3))
 
 Refactoring of the original script.
-Support for external tools (valgrind, wdiff) not included yet.
-
 
 **Progress**
 
-- [ ] App
-- [ ] PVCheckDriver
-- [ ] ResultFormatter
-  * [ ] TextFormatter
-  * [ ] ColoredTextFormatter
+- [X] app
+- [X] PVCheck
+- [X] Formatter
+  * [X] TextFormatter
+  * [X] ColoredTextFormatter
   * [ ] JSONFormatter
   * [ ] CombinedFormatter
-- [ ] executor
+- [X] Executor
+  * [X] ValgrindExecutor
 - [X] match
+  * [ ] wdiff
 - [X] parser
 - [X] TestSuite
 - [X] TestCase
