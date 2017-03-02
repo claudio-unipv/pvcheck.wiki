@@ -11,8 +11,8 @@ Refactoring of the original script.
 - [X] Formatter
   * [X] TextFormatter
   * [X] ColoredTextFormatter
-  * [ ] JSONFormatter
-  * [ ] CombinedFormatter
+  * [X] JSONFormatter
+  * [X] CombinedFormatter
 - [X] Executor
   * [X] ValgrindExecutor
 - [X] match
